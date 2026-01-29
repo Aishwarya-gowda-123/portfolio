@@ -1,0 +1,19 @@
+# dependencies
+node_modules
+
+# production
+build
+
+# misc
+.DS_Store
+.env
+.p2
+.metadata
+.classpath
+.project
+.settings
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
